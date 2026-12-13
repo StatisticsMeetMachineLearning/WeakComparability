@@ -5,6 +5,8 @@ R code for trend analysis of recurrent gap times under the weak comparability co
 
 Liu P., Huang Y., Chan K.C.G., Chen Y.Q. (2023). *Semiparametric Trend Analysis for Stratified Recurrent Gap Times Under Weak Comparability Constraint.* Statistics in Biosciences 15(2): 455-474. DOI: [10.1007/s12561-023-09376-8](https://doi.org/10.1007/s12561-023-09376-8)
 
+Archived software release: [10.5281/zenodo.25166062](https://doi.org/10.5281/zenodo.25166062) (Zenodo, v1.0.0).
+
 ## What it does
 
 For recurrent events (for example repeated hospital admissions), the gap times between events are analysed with an accelerated failure time model. The code estimates the time-trend coefficient with two rank-based estimators:
