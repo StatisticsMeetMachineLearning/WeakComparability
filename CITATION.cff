@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: CC0-1.0
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "WeakComparability"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Liu
+    given-names: Peng
+preferred-citation:
+  type: article
+  title: "Semiparametric Trend Analysis for Stratified Recurrent Gap Times Under Weak Comparability Constraint"
+  authors:
+    - {family-names: Liu, given-names: Peng}
+    - {family-names: Huang, given-names: Yijian}
+    - {family-names: Chan, given-names: Kwun Chuen Gary}
+    - {family-names: Chen, given-names: Ying Qing}
+  journal: "Statistics in Biosciences"
+  volume: 15
+  issue: 2
+  start: 455
+  end: 474
+  year: 2023
+  doi: "10.1007/s12561-023-09376-8"
