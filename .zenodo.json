@@ -1,0 +1,8 @@
+{
+  "title": "WeakComparability",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "description": "R code accompanying 'Semiparametric Trend Analysis for Stratified Recurrent Gap Times Under Weak Comparability Constraint' (Statistics in Biosciences, 2023).",
+  "creators": [{"name": "Liu, Peng", "affiliation": "Loughborough University"}],
+  "related_identifiers": [{"relation": "isSupplementTo", "identifier": "10.1007/s12561-023-09376-8", "scheme": "doi"}]
+}
