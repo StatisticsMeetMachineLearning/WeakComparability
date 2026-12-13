@@ -4,6 +4,8 @@ message: "If you use this software, please cite the paper below."
 title: "WeakComparability"
 type: software
 license: Apache-2.0
+doi: "10.5281/zenodo.25166062"
+version: "1.0.0"
 authors:
   - family-names: Liu
     given-names: Peng
